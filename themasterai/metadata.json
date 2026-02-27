@@ -1,0 +1,7 @@
+{
+  "name": "themastertmnew",
+  "description": "A premium, production-grade AI assistant integrated into a modern SaaS web application, featuring multiple specialized modes and multi-language support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
